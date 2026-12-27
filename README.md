@@ -72,8 +72,6 @@ Also: AWS Lambda, S3, API Gateway, CI/CD
 A development project exploring modern web technologies.
 
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=rajamanojkumar&theme=tokyonight&hide_border=true" />
-</p>
 
 🤝 Let's Connect
 
