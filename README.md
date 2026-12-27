@@ -68,45 +68,10 @@ Also: REST APIs, Microservices, Kafka
 
 Also: AWS Lambda, S3, API Gateway, CI/CD
 
-🧠 Systems & Emerging Technologies
-Distributed Systems & System Design
-OAuth 2.0, JWT & DPoP
-Swagger / OpenAPI
-Model Context Protocol (MCP)
-LLM Integrations
-🌟 Featured Projects
-🔹 PulseOps
-
-Real-time API Observability & Incident Management
-
-A real-time observability and telemetry dashboard designed to monitor APIs and manage incidents.
-
-React TypeScript Monitoring Observability
-
-🔹 MERN Frontend
-
-Responsive Full Stack Application Frontend
-
-A responsive React frontend featuring JWT authentication, REST API integration, and dynamic state management.
-
-React JavaScript JWT REST API
-
-🔹 E-commerce Static
-
-A static e-commerce web project focused on frontend development and user interface design.
-
-🔹 Mind Byte Dev
 
 A development project exploring modern web technologies.
 
-📊 GitHub Statistics
 
-<p align="center">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=rajamanojkumar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajamanojkumar&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
 <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=rajamanojkumar&theme=tokyonight&hide_border=true" />
 </p>
 
