@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hi, I'm Raja Manoj Kumar 👋
+**Full Stack Engineer**  · Node.js · React  · Java  · TypeScript · Distributed Systems
+📍 Hyderabad, India
 
-<!--
-**rajamanojkumar/rajamanojkumar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+### 🛠️ Technical Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | JavaScript, TypeScript, Java, SQL[cite: 3] |
+| **Frontend** | React.js, HTML5, CSS3, Bootstrap[cite: 3] |
+| **Backend & Messaging** | Node.js, Java, Express.js, REST APIs, Microservices, Kafka[cite: 3] |
+| **Databases & Caching** | PostgreSQL, Redis, MongoDB, MySQL[cite: 3] |
+| **Cloud & DevOps** | AWS (Lambda, S3, API Gateway), Docker, Kubernetes, Jenkins, CI/CD[cite: 3] |
+| **Systems & AI** | Distributed Systems, System Design, OAuth, JWT, DPOP, Swagger/OpenAPI, MCP, LLM Integrations[cite: 3] |
+
+#### 📫 Connect with Me
+* **Email:** rajamanoj400@gmail.com
+* **LinkedIn:** https://www.linkedin.com/in/raja-manoj/
